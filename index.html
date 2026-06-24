@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xícaras Exclusivas | Personalize Seu Momento</title>
+    <meta name="description" content="Crie xícaras personalizadas com suas fotos, frases e designs favoritos. Alta qualidade e entrega rápida.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">ArteNaXícara</a>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#colecao">Coleção</a></li>
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#contato" class="btn btn-nav">Fazer Pedido</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="img/banner.jpg" alt="Xícaras personalizadas banner">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content fade-in-up">
+            <h1>Canecas que<br><span>Contam Histórias.</span></h1>
+            <p>Transforme seu café da manhã com xícaras exclusivas, feitas com a sua essência. O presente perfeito para quem você ama, ou para você mesmo.</p>
+            <div class="hero-buttons">
+                <a href="#colecao" class="btn btn-primary">Ver Modelos</a>
+                <a href="#como-funciona" class="btn btn-secondary">Como Personalizar <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-card slide-in">
+                <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                <h3>Cerâmica Premium</h3>
+                <p>Material de alta resistência que mantém a temperatura da sua bebida por mais tempo.</p>
+            </div>
+            <div class="feature-card slide-in" style="transition-delay: 0.1s;">
+                <div class="feature-icon"><i class="fas fa-print"></i></div>
+                <h3>Impressão HD</h3>
+                <p>Cores vibrantes que não desbotam com o tempo. Qualidade fotográfica na sua xícara.</p>
+            </div>
+            <div class="feature-card slide-in" style="transition-delay: 0.2s;">
+                <div class="feature-icon"><i class="fas fa-fire-burner"></i></div>
+                <h3>Micro-ondas e Lava-louças</h3>
+                <p>Totalmente seguras para o uso diário sem perder o brilho e a qualidade da arte.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection / Best Sellers -->
+    <section class="collection" id="colecao">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Nossas Xícaras</h2>
+                <p>Escolha o estilo que mais combina com você</p>
+            </div>
+            
+            <div class="collection-grid">
+                <!-- Product 1 -->
+                <div class="product-card fade-in">
+                    <div class="product-image">
+                        <img src="img/xicara-classica.jpg" alt="Xícara Clássica">
+                        <div class="product-overlay">
+                            <button class="btn btn-sm">Personalizar</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Linha Clássica</h3>
+                        <p>Elegância atemporal para o dia a dia.</p>
+                        <span class="price">R$ 39,90</span>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="product-image">
+                        <img src="img/xicara-moderna.jpg" alt="Xícara Moderna">
+                        <div class="product-overlay">
+                            <button class="btn btn-sm">Personalizar</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Design Moderno</h3>
+                        <p>Linhas retas e design arrojado.</p>
+                        <span class="price">R$ 49,90</span>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="product-image">
+                        <img src="img/xicara-tompastel.jpg" alt="Xícara Tom Pastel">
+                        <div class="product-overlay">
+                            <button class="btn btn-sm">Personalizar</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Tons Pastéis</h3>
+                        <p>Delicadeza que acalma na hora do chá.</p>
+                        <span class="price">R$ 44,90</span>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card fade-in" style="transition-delay: 0.3s;">
+                    <div class="product-image">
+                        <img src="img/xicara-personalizada.jpg" alt="Xícara Totalmente Personalizada">
+                        <div class="product-overlay">
+                            <button class="btn btn-sm">Personalizar</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Arte Livre</h3>
+                        <p>Estampas 360º com fotos ou ilustrações.</p>
+                        <span class="price">R$ 54,90</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Parallax -->
+    <section class="gallery">
+        <div class="gallery-container">
+            <div class="gallery-item"><img src="img/xicara-perso01.jpg" alt="Inspiração 1"></div>
+            <div class="gallery-item"><img src="img/xicara-cha.jpg" alt="Inspiração 2"></div>
+            <div class="gallery-item"><img src="img/xicara01.jpg" alt="Inspiração 3"></div>
+            <div class="gallery-item"><img src="img/xicara-perso03.jpg" alt="Inspiração 4"></div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section class="how-it-works" id="como-funciona">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Como Funciona?</h2>
+                <p>Seu produto exclusivo em 3 passos simples</p>
+            </div>
+            <div class="steps-container">
+                <div class="step fade-in">
+                    <div class="step-number">01</div>
+                    <div class="step-icon"><i class="fas fa-mouse-pointer"></i></div>
+                    <h3>Escolha o Modelo</h3>
+                    <p>Selecione a cor, formato e o tipo de cerâmica da sua preferência em nossa loja.</p>
+                </div>
+                <div class="step fade-in" style="transition-delay: 0.1s;">
+                    <div class="step-number">02</div>
+                    <div class="step-icon"><i class="fas fa-upload"></i></div>
+                    <h3>Envie sua Arte</h3>
+                    <p>Faça o upload de fotos, logos ou escreva aquela frase marcante que você adora.</p>
+                </div>
+                <div class="step fade-in" style="transition-delay: 0.2s;">
+                    <div class="step-number">03</div>
+                    <div class="step-icon"><i class="fas fa-box-open"></i></div>
+                    <h3>Receba em Casa</h3>
+                    <p>Nós preparamos com carinho e entregamos na sua porta, pronto para presentear ou usar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contato">
+        <div class="container fade-in-up">
+            <h2>Pronto para criar sua xícara inesquecível?</h2>
+            <p>Fale conosco pelo WhatsApp e nossa equipe de design vai te ajudar a montar a estampa perfeita sem custo adicional!</p>
+            <a href="#" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Chamar no WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">ArteNaXícara</a>
+                <p>Especialistas em criar momentos através de canecas personalizadas de alta qualidade.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#colecao">Coleção</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p><i class="fas fa-envelope"></i> ola@artenaxicara.com.br</p>
+                <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ArteNaXícara. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
